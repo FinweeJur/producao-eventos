@@ -1,4 +1,4 @@
-﻿# Checklist de produção — XII Seminário Nacional do IPDMS 2027
+# Checklist de produção — XII Seminário Nacional do IPDMS 2027
 
 > **Operação do XII Seminário Nacional Direitos, Pesquisa e Movimentos Sociais — agosto de 2027, em Belo Horizonte ou Diamantina (MG) — cidade-sede a definir.**
 > Feito para importar no app **Produção Cultural** (setores: Pré-produção, Infraestrutura, Divulgação, Recepção, Produção).
@@ -13,7 +13,8 @@
 1. Abra o app e crie o evento a partir do modelo **Seminário** (agosto/2027).
 2. Importe `checklist-seminario-ipdms-2027.json` (ou copie as tarefas à mão).
 3. Distribua com o botão **Distribuir tarefas** e confirme responsáveis.
-4. Use o checklist junto ao Plano 2027 do IPDMS (`ipdms-plano-crescimento/01-plano/plano-2027.md`) e às pendências da Secretaria (`SEC-30`); a cidade-sede (BH ou Diamantina) e a parceria local (UFMG ou UFVJM) devem ser decididas em janeiro.
+4. Use o checklist junto ao Plano 2027 do IPDMS (`ipdms-plano-crescimento/01-plano/plano-2027.md`), ao plano do Seminário (`04-secretaria/seminario-2027/plano-seminario-2027.md`) e às pendências da Secretaria (`SEC-30`). A cidade-sede (BH ou Diamantina) e a parceria local (UFMG ou UFVJM) devem ser decididas em janeiro.
+5. Financiadores e sugestões concretas: veja `docs/financiadores-seminario-2027.md`.
 
 ## Definição e base — jan–fev/2027
 
@@ -115,12 +116,32 @@
 | 12 | Dar devolutiva às Seções/GTs e registrar o Seminário na memória do IPDMS | Produção | 3 | 2h | out/2027 | Registro na memória e retorno às Seções/GTs |
 | 13 | Definir periodicidade e próximos encontros (IPDMS/RENAP/RENAJU) com base na avaliação | Produção | 3 | 3h | nov–dez/2027 | Proposta para 2028 aprovada pela Secretaria |
 
+## Captação, financiadores e alinhamento nacional — jan–jun/2027
+
+| # | Tarefa | Setor | Crit. | Horas | Prazo | Resultado |
+|---|---|---|---:|---:|---|---|
+| 1 | Mapear editais e financiadores do Seminário (Fundo Brasil, Fundo Casa, CNPq, CAPES, OAB-MG, CAA-MG) e montar planilha de acompanhamento | Pré-produção | 4 | 6h | jan/2027 | Planilha de financiadores com status, prazos, valores, links e responsáveis |
+| 2 | Verificar exigências documentais dos editais (CNPJ, certidões, conta institucional, contrapartida) com a Tesouraria/contador | Pré-produção | 5 | 4h | jan/2027 | Checklist de documentos por edital |
+| 3 | Redigir e submeter proposta ao Edital Geral 2027 do Fundo Brasil (até R$ 50 mil; prazo final 03/03/2027) | Pré-produção | 5 | 16h | jan–fev/2027 | Proposta submetida até 20/02/2027 (prazo final 03/03/2027, 18h) |
+| 4 | Articular pesquisador/a de PPG parceiro (UFMG ou UFVJM) para chamadas CNPq/CAPES (ARC/eventos e auxílios) | Pré-produção | 5 | 8h | jan–fev/2027 | Carta de parceria e proponente definidos |
+| 5 | Apoiar submissão à Chamada CNPq/MIR nº 22/2026 (igualdade racial; até 15/02/2027) via pesquisador/a parceiro | Pré-produção | 4 | 8h | jan–fev/2027 | Proposta enviada por pesquisador/a de instituição parceira |
+| 6 | Apoiar submissão à Chamada CNPq nº 38/2026 (feminicídio e violências de gênero; até 02/03/2027) via pesquisador/a parceiro | Pré-produção | 4 | 8h | jan–fev/2027 | Proposta enviada por pesquisador/a de instituição parceira |
+| 7 | Confirmar prazo da Chamada CNPq nº 35/2026 (desinformação/plataformas) e monitorar reedição da Chamada CNPq ARC/eventos | Pré-produção | 3 | 3h | mar/2027 | Alerta de prazo e decisão de submissão registrada |
+| 8 | Monitorar chamadas do Fundo Casa Socioambiental e preparar pré-proposta com parceiros territoriais (GT4/GT5/GT13) | Pré-produção | 3 | 4h | mensal/2027 | Pré-proposta pronta para submeter quando abrir a chamada |
+| 9 | Enviar ofício à OAB-MG (Presidência e Comissões de Direitos Humanos, Meio Ambiente e Esportes) pedindo apoio institucional, divulgação e estrutura | Pré-produção | 4 | 4h | jan/2027 | Ofício protocolado e reunião agendada |
+| 10 | Propor à CAA-MG a atividade 'Trilha Ecológica da Advocacia Mineira' (Nova Lima/RMBH ou Diamantina) e apoio institucional ao Seminário | Pré-produção | 4 | 8h | jan–fev/2027 | Proposta protocolada com orçamento, segurança e retorno da CAA-MG |
+| 11 | Reservar trilha, guia credenciado, seguro e autorização do órgão gestor (Nova Lima ou Diamantina) | Infraestrutura | 4 | 6h | abr–jun/2027 | Autorizações, seguro e guia confirmados |
+| 12 | Realizar encontros online abertos de construção nacional do Seminário (2ª terça, 19h–20h30, fev–ago/2027) | Produção | 4 | 1.5h | mensal (fev–ago) | Ata/resumo e encaminhamentos em cada encontro |
+| 13 | Compartilhar no geral da Secretaria as decisões e tarefas principais do Seminário (cidade-sede, orçamento, alinhamento nacional, prestação de contas) | Produção | 4 | 3h | mensal/2027 | Itens registrados no calendário e nas pendências gerais do painel |
+| 14 | Registrar prestação de contas parcial e final de editais e patrocínios | Pré-produção | 4 | 4h | mar–out/2027 | Relatórios entregues e conciliados com a Tesouraria |
+
 ---
 
 ## Riscos que este checklist não resolve sozinho
 
 - **Cidade-sede indefinida (BH ou Diamantina).** Sem decisão em janeiro, a reserva de local, a parceria local e o orçamento de transporte ficam travados. Decida com critérios comparáveis e registre em ata.
-- **Equipe pequena e voluntária.** 70 tarefas com poucas pessoas viram fila. Priorize criticidade 5 e use o botão Distribuir tarefas; uma produção vira três (e-mail, site, redes/WhatsApp).
-- **Recursos e prestação de contas.** O fluxo financeiro do evento deve ser aprovado pela Tesouraria antes de qualquer gasto; comprovantes arquivados desde o primeiro dia.
-- **Programação e Salas.** Se a programação ou o local mudar, atualize juntos o site, o app e a comunicação.
+- **Equipe pequena e voluntária.** 84 tarefas com poucas pessoas viram fila. Priorize criticidade 5 e use o botão Distribuir tarefas; uma produção vira três (e-mail, site, redes/WhatsApp).
+- **Recursos e prestação de contas.** O fluxo financeiro do evento deve ser aprovado pela Tesouraria antes de qualquer gasto; comprovantes arquivados desde o primeiro dia. Recursos de edital/fundação exigem conta em nome da organização (CNPJ) — não usar conta pessoal.
+- **Editais e prazos.** Status, prazos e valores mudam; conferir cada edital oficial na data da submissão. O IPDMS precisa estar com documentação regular para submeter.
+- **Programação e salas.** Se a programação ou o local mudar, atualize juntos o site, o app e a comunicação.
 - **Dados pessoais.** Lista de convidados/as, alojamento e inscrições ficam em ambiente restrito; nunca em grupo público nem em modelo de nuvem.

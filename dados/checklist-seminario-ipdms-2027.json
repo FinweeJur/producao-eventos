@@ -698,5 +698,145 @@
     "horas": 3,
     "prazo": "nov–dez/2027",
     "resultado": "Proposta para 2028 aprovada pela Secretaria"
+  },
+  {
+    "id": "capt-71",
+    "fase": "Captação, financiadores e alinhamento nacional — jan–jun/2027",
+    "titulo": "Mapear editais e financiadores do Seminário (Fundo Brasil, Fundo Casa, CNPq, CAPES, OAB-MG, CAA-MG) e montar planilha de acompanhamento",
+    "setor": "Pré-produção",
+    "criticidade": 4,
+    "horas": 6,
+    "prazo": "jan/2027",
+    "resultado": "Planilha de financiadores com status, prazos, valores, links e responsáveis"
+  },
+  {
+    "id": "capt-72",
+    "fase": "Captação, financiadores e alinhamento nacional — jan–jun/2027",
+    "titulo": "Verificar exigências documentais dos editais (CNPJ, certidões, conta institucional, contrapartida) com a Tesouraria/contador",
+    "setor": "Pré-produção",
+    "criticidade": 5,
+    "horas": 4,
+    "prazo": "jan/2027",
+    "resultado": "Checklist de documentos por edital"
+  },
+  {
+    "id": "capt-73",
+    "fase": "Captação, financiadores e alinhamento nacional — jan–jun/2027",
+    "titulo": "Redigir e submeter proposta ao Edital Geral 2027 do Fundo Brasil (até R$ 50 mil; prazo final 03/03/2027)",
+    "setor": "Pré-produção",
+    "criticidade": 5,
+    "horas": 16,
+    "prazo": "jan–fev/2027",
+    "resultado": "Proposta submetida até 20/02/2027 (prazo final 03/03/2027, 18h)"
+  },
+  {
+    "id": "capt-74",
+    "fase": "Captação, financiadores e alinhamento nacional — jan–jun/2027",
+    "titulo": "Articular pesquisador/a de PPG parceiro (UFMG ou UFVJM) para chamadas CNPq/CAPES (ARC/eventos e auxílios)",
+    "setor": "Pré-produção",
+    "criticidade": 5,
+    "horas": 8,
+    "prazo": "jan–fev/2027",
+    "resultado": "Carta de parceria e proponente definidos"
+  },
+  {
+    "id": "capt-75",
+    "fase": "Captação, financiadores e alinhamento nacional — jan–jun/2027",
+    "titulo": "Apoiar submissão à Chamada CNPq/MIR nº 22/2026 (igualdade racial; até 15/02/2027) via pesquisador/a parceiro",
+    "setor": "Pré-produção",
+    "criticidade": 4,
+    "horas": 8,
+    "prazo": "jan–fev/2027",
+    "resultado": "Proposta enviada por pesquisador/a de instituição parceira"
+  },
+  {
+    "id": "capt-76",
+    "fase": "Captação, financiadores e alinhamento nacional — jan–jun/2027",
+    "titulo": "Apoiar submissão à Chamada CNPq nº 38/2026 (feminicídio e violências de gênero; até 02/03/2027) via pesquisador/a parceiro",
+    "setor": "Pré-produção",
+    "criticidade": 4,
+    "horas": 8,
+    "prazo": "jan–fev/2027",
+    "resultado": "Proposta enviada por pesquisador/a de instituição parceira"
+  },
+  {
+    "id": "capt-77",
+    "fase": "Captação, financiadores e alinhamento nacional — jan–jun/2027",
+    "titulo": "Confirmar prazo da Chamada CNPq nº 35/2026 (desinformação/plataformas) e monitorar reedição da Chamada CNPq ARC/eventos",
+    "setor": "Pré-produção",
+    "criticidade": 3,
+    "horas": 3,
+    "prazo": "mar/2027",
+    "resultado": "Alerta de prazo e decisão de submissão registrada"
+  },
+  {
+    "id": "capt-78",
+    "fase": "Captação, financiadores e alinhamento nacional — jan–jun/2027",
+    "titulo": "Monitorar chamadas do Fundo Casa Socioambiental e preparar pré-proposta com parceiros territoriais (GT4/GT5/GT13)",
+    "setor": "Pré-produção",
+    "criticidade": 3,
+    "horas": 4,
+    "prazo": "mensal/2027",
+    "resultado": "Pré-proposta pronta para submeter quando abrir a chamada"
+  },
+  {
+    "id": "capt-79",
+    "fase": "Captação, financiadores e alinhamento nacional — jan–jun/2027",
+    "titulo": "Enviar ofício à OAB-MG (Presidência e Comissões de Direitos Humanos, Meio Ambiente e Esportes) pedindo apoio institucional, divulgação e estrutura",
+    "setor": "Pré-produção",
+    "criticidade": 4,
+    "horas": 4,
+    "prazo": "jan/2027",
+    "resultado": "Ofício protocolado e reunião agendada"
+  },
+  {
+    "id": "capt-80",
+    "fase": "Captação, financiadores e alinhamento nacional — jan–jun/2027",
+    "titulo": "Propor à CAA-MG a atividade 'Trilha Ecológica da Advocacia Mineira' (Nova Lima/RMBH ou Diamantina) e apoio institucional ao Seminário",
+    "setor": "Pré-produção",
+    "criticidade": 4,
+    "horas": 8,
+    "prazo": "jan–fev/2027",
+    "resultado": "Proposta protocolada com orçamento, segurança e retorno da CAA-MG"
+  },
+  {
+    "id": "capt-81",
+    "fase": "Captação, financiadores e alinhamento nacional — jan–jun/2027",
+    "titulo": "Reservar trilha, guia credenciado, seguro e autorização do órgão gestor (Nova Lima ou Diamantina)",
+    "setor": "Infraestrutura",
+    "criticidade": 4,
+    "horas": 6,
+    "prazo": "abr–jun/2027",
+    "resultado": "Autorizações, seguro e guia confirmados"
+  },
+  {
+    "id": "capt-82",
+    "fase": "Captação, financiadores e alinhamento nacional — jan–jun/2027",
+    "titulo": "Realizar encontros online abertos de construção nacional do Seminário (2ª terça, 19h–20h30, fev–ago/2027)",
+    "setor": "Produção",
+    "criticidade": 4,
+    "horas": 1.5,
+    "prazo": "mensal (fev–ago)",
+    "resultado": "Ata/resumo e encaminhamentos em cada encontro"
+  },
+  {
+    "id": "capt-83",
+    "fase": "Captação, financiadores e alinhamento nacional — jan–jun/2027",
+    "titulo": "Compartilhar no geral da Secretaria as decisões e tarefas principais do Seminário (cidade-sede, orçamento, alinhamento nacional, prestação de contas)",
+    "setor": "Produção",
+    "criticidade": 4,
+    "horas": 3,
+    "prazo": "mensal/2027",
+    "resultado": "Itens registrados no calendário e nas pendências gerais do painel"
+  },
+  {
+    "id": "capt-84",
+    "fase": "Captação, financiadores e alinhamento nacional — jan–jun/2027",
+    "titulo": "Registrar prestação de contas parcial e final de editais e patrocínios",
+    "setor": "Pré-produção",
+    "criticidade": 4,
+    "horas": 4,
+    "prazo": "mar–out/2027",
+    "resultado": "Relatórios entregues e conciliados com a Tesouraria"
   }
 ]
