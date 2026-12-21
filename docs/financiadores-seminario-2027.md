@@ -42,3 +42,58 @@
 - **Mar–out/2027:** acompanhar submissões, contratos, prestações de contas parciais e final.
 
 > Este documento integra o plano do XII Seminário (`04-secretaria/seminario-2027/` no projeto de planejamento) e o checklist de produção (`docs/checklist-seminario-ipdms-2027.md`). Não é consultoria jurídica nem garantia de edital.
+---
+
+## 5. Complemento — parceiras/os e custos pequenos rateados (pesquisa de 20/12/2026)
+
+**Regra desta seção:** além dos financiadores maiores, mapear quem pode assumir **partes pequenas** do custo (café, material, serviços, equipamento, espaço) para que o caixa do evento não dependa de uma única fonte. Tudo abaixo precisa de confirmação direta antes de virar compromisso.
+
+### 5.1 CESE — Coordenadoria Ecumênica de Serviço
+- **Site oficial:** https://www.cese.org.br/ · **Sitemap citado pelo próprio robots.txt:** https://cese.org.br/sitemap_index.xml
+- **Situação em 20/12/2026:** o robots.txt permite nosso acesso às páginas públicas (`Allow /`), mas tanto `https://www.cese.org.br/` quanto `https://cese.org.br/` responderam **HTTP 403** ao acesso automatizado nesta sessão. **Não foi possível ler prazos, valores ou linhas vigentes.** Não houve tentativa de burlar bloqueio.
+- **O que sabemos sem acessar o site:** a CESE é uma organização ecumênica brasileira de apoio a grupos e movimentos populares, com histórico de financiamento a projetos de pequeno porte nas áreas de direitos humanos, educação popular, saúde, geração de renda e comunicação comunitária. `[confirmar]`
+- **Encaminhamento concreto:** contatar por telefone/e-mail institucional (não por formulário anônimo nem redes sociais) pedindo: (1) quais linhas estão abertas em 2027; (2) se aceitam propostas para **evento de formação com atividades de base**; (3) valor-teto e exigências documentais. Marcar como **“verificar manualmente”** até conseguir resposta.
+
+### 5.2 Universidades — UFMG e UFVJM
+| Instituição | O que já verifiquei | Uso concreto sugerido | Status |
+|---|---|---|---|
+| **UFVJM** (Diamantina) | **PROEXC – Pró-Reitoria de Extensão e Cultura** ativa. Editais abertos/em andamento cadastrados: **Edital 01/2027 – PIBEX (bolsas de extensão)** e **Edital 02/2027 – PROCARTE (apoio à cultura e à arte)**. Serviços declarados: **empréstimo de equipamentos permanentes**, **empréstimo de carreta**, registro de ações de extensão, emissão de certificados. Programas: “Universidade nas Comunidades”, TRAMAS (cultura). Página: https://portal.ufvjm.edu.br/proexc | Se Diamantina for a sede: pedir oficialmente **cessão de equipamentos (som, projeção, mesas), carreta para transporte de participantes/exposição e certificado institucional**. Buscar um(a) docente coordenador(a) de projeto de extensão para **co-executar** parte da programação (oficinas, rodas de memória, exposição). Os editais PIBEX/PROCARTE financiam **bolsas internas** — podem beneficiar estudantes que atuarão no evento, se houver coordenação acadêmica. | Verificado em 20/12/2026 |
+| **UFMG** (Belo Horizonte) | Portal e páginas institucionais existem, mas o `robots.txt` retornou **HTTP 403** ao nosso acesso automatizado; seguindo a política de leitura responsável, **interrompemos o rastreamento** após a página inicial. Há páginas conhecidas de **Fundações de Apoio** e de **Parcerias e Convênios** no portal. | Se BH for a sede: iniciar contato formal com a **Pró-Reitoria de Extensão e Cultura** e com a **Faculdade de Direito**; usar os canais oficiais de parcerias/fundações de apoio para saber se há previsão de apoio a eventos científicos e culturais, cessão de salas e bolsas. Verificar também o calendário de editais internos e a possibilidade de publicar o Seminário como atividade de extensão. | **[confirmar manualmente]** |
+
+**Sugestão prática comum:** levar à universidade um pedido objetivo, em 1 página: datas, público estimado, necessidades concretas (salas, som, projetor, internet, cadeiras, carreta, certificados, intérprete de Libras), contrapartidas oferecidas (visibilidade institucional, publicação nos Anais, formação para estudantes) e responsáveis docentes. Pedido grande vira conversa longa; pedido específico viabiliza “sim” parcial.
+
+### 5.3 Governo federal — onde procurar e como não perder tempo
+Nenhum dos portais federais pesquisados tem hoje um **edital aberto específico para custear café, material ou serviços soltos de um evento**. Os caminhos realistas são convênios e **emendas parlamentares**, sempre exigindo **CNPJ ativo, certidões e conta própria**:
+- **Ministério dos Direitos Humanos e da Cidadania (MDHC)** — https://www.gov.br/mdh/pt-br : possui Ações e Programas, Assessoria Parlamentar e Federativos e canal de emendas. Não localizei chamada aberta para evento em 20/12/2026. **Uso:** buscar articulação temática (direitos humanos, memória, cidadania) via assessoria parlamentar e via programas em execução; marcar `[confirmar]`.
+- **Ministério da Justiça e Segurança Pública (MJSP)** — https://www.gov.br/mj/pt-br : instrumentos formais identificados: **Fundos** (incluindo o **Fundo de Defesa dos Direitos Difusos**), **Convênios e Transferências**, **Termos de Execução Descentralizada (TED)**, **Acordos de Cooperação Técnica** e **Emendas Parlamentares**. Página de referência: https://www.gov.br/mj/pt-br/assuntos/seus-direitos/consumidor/direitos-difusos . **Uso:** somente com documentação regular; recursos costumam ser para projetos estruturantes, não para despesas avulsas de café/evento.
+- **Ministério da Educação (MEC)** — https://www.gov.br/mec/pt-br : seção de **Convênios e Transferências** e **Acordos de Cooperação Técnica**; há programas de educação para cidadania, mas nenhum edital direto para o perfil do Seminário localizado hoje. **Uso:** indireto, via universidades parceiras e programas de extensão.
+- **Ministério da Igualdade Racial (MIR)** — https://www.gov.br/igualdaderacial/pt-br : mantém **Programas e Projetos** e **Convênios e Transferências**; sem edital aberto localizado hoje. **Uso:** conectar aos GTs de relações raciais e à pauta de igualdade racial, buscando articulação institucional.
+- **Ministério da Cultura (MinC)** — https://www.gov.br/cultura/pt-br : a via mais próxima é a política cultural existente (Cultura Viva, PNAB e editais municipais/estaduais). **Uso:** verificar na Secretaria de Cultura de BH ou de Diamantina se haverá edital municipal com cotas para formação/comunicação; inscrever o IPDMS somente se a entidade estiver apta.
+- **Emendas parlamentares estaduais e federais** — caminho mais viável para cobrir **despesas pequenas e específicas** (coffee break, material gráfico, transporte, sonorização). Exige lista de documentos, cadastro e relação política. Preparar **kit padrão** (estatuto, CNPJ, certidões, orçamento, objeto, contrapartida) com Tesouraria e usá-lo em todas as solicitações.
+
+### 5.4 ALMG — Escola do Legislativo, CDH e infraestrutura
+Links oficiais verificados em 20/12/2026:
+- **Escola do Legislativo** — https://www.almg.gov.br/servicos/escola-do-legislativo/inicial/ : cursos, palestras e formação técnica/política. Pode apoiar com **certificação, divulgação acadêmica e mediação pedagógica**; verificar parceria pontual para oficina ou mesa sobre direitos humanos e legislação estadual. `[confirmar]`
+- **Espaço Cidadania** e **Assembleia Cultural** — https://www.almg.gov.br/servicos/espaco-cidadania/ · https://www.almg.gov.br/servicos/assembleia-cultural/inicial/ : possíveis espaços/agenda para atividade formativa, lançamento de livro, exposição ou recepção protocolar. Pedir agendamento com antecedência e confirmar regras de uso. `[confirmar]`
+- **Comissões** (inclusive **Comissão de Direitos Humanos**) — https://www.almg.gov.br/atividade-parlamentar/comissoes/inicial/ : solicitar **audiência pública ou reunião temática** conjunta, dentro da agenda oficial, sobre direitos humanos e pesquisa militante; ajuda legitimidade, imprensa e mobilização sem custo significativo.
+- **Emendas parlamentares estaduais** — https://www.almg.gov.br/atividade-parlamentar/emendas-parlamentares/inicial/ : cada deputada/deputado pode destinar recursos impositivos a entidades/municípios. **Uso:** preparar o kit documental e procurar bancadas aliadas em janeiro/fevereiro de 2027. A execução fica a cargo do Executivo estadual.
+
+### 5.5 OAB e CAA (nacional e Minas Gerais)
+- **OAB nacional** — https://www.oab.org.br/ : comissão e pautas de direitos humanos; sem edital específico de custeio identificado. **Uso:** apoio institucional, divulgação e articulação com Comissões.
+- **OAB-MG** — https://www.oabmg.org.br/ : **site respondeu HTTP 403 ao acesso automatizado em 20/12/2026**; verificar manualmente. Pedir reunião com Presidência e Comissões de **Direitos Humanos, Meio Ambiente e Esportes** (e Regional Jequitinhonha se Diamantina) para apoio institucional, espaço e divulgação.
+- **CAA-MG** — https://caamg.org.br/ : já verificamos programas esportivos e de bem-estar (“Corra e Movimente-se”, Academia + Fit, Jogos da Advocacia, incluindo edição regional em Diamantina). **Uso para custos pequenos:** patrocínio/logística da **Trilha Ecológica da Advocacia Mineira**, apoio com estrutura (tenda, água, kit lanche, seguro) e divulgação interna. Formalizar por ofício/projeto breve.
+
+### 5.6 Quadro de rateio de custos pequenos (proposta inicial)
+| Rubrica | Candidata(o) principal | Alternativa | Cuidado |
+|---|---|---|---|
+| Coffee break | CAA-MG / OAB local | Padarias e cafés apoiadores por cota simbólica | Registrar doação/patrocínio; nota fiscal |
+| Material gráfico | Gráfica apoiadora local | Cotas de apoio individuais | Orçamento triplo; evitar gasto pessoal |
+| Transporte | UFVJM (carreta/veículos) e vans divididas por blocos | Patrocínio de transportadora local | Seguro, autorização, responsabilidade |
+| Espaços | UFVJM / ALMG / OAB | Salas cedidas por movimentos e escolas | Termos de uso e liberação antecipada |
+| Som e projeção | Empréstimo de equipamentos (PROEXC/UFVJM) | Operadores voluntários | Teste prévio e backup |
+| Comunicação | Equipes de comunicação das três associações | Extensionistas bolsistas | Banco de imagens com consentimento |
+| Acessibilidade | Intérpretes de Libras e materiais acessíveis via universidade | Doação de profissionais | Prever desde o orçamento-base |
+| Certificados | Emissão via PROEXC/UFVJM ou ALMG | Impressão solidária | Padronizar carga horária |
+| Trilha ecológica | CAA-MG (guia, seguro, kit) | Inscrição solidária | Autorização do parque e aprovação da Tesouraria |
+
+**Limite de segurança:** recurso de edital/fundação **não entra em conta pessoal**; qualquer patrocínio/doação deve ter recibo, finalidade registrada e prestação de contas. Sem exceção.
