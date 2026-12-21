@@ -1,0 +1,702 @@
+[
+  {
+    "id": "def-1",
+    "fase": "Definição e base — jan–fev/2027",
+    "titulo": "Definir a cidade-sede: Belo Horizonte ou Diamantina (MG), com critérios de local, parceria, custo, acessibilidade e logística",
+    "setor": "Pré-produção",
+    "criticidade": 5,
+    "horas": 12,
+    "prazo": "jan/2027",
+    "resultado": "Decisão registrada em ata, com justificativa comparando as duas opções"
+  },
+  {
+    "id": "def-2",
+    "fase": "Definição e base — jan–fev/2027",
+    "titulo": "Definir datas do XII Seminário em agosto/2027 e formato (presencial, com atividades híbridas se necessário)",
+    "setor": "Pré-produção",
+    "criticidade": 5,
+    "horas": 4,
+    "prazo": "jan/2027",
+    "resultado": "Datas e formato aprovados pela Secretaria"
+  },
+  {
+    "id": "def-3",
+    "fase": "Definição e base — jan–fev/2027",
+    "titulo": "Contatar e formalizar parceria local: UFMG (BH) ou UFVJM (Diamantina), conforme cidade escolhida",
+    "setor": "Pré-produção",
+    "criticidade": 5,
+    "horas": 8,
+    "prazo": "jan–fev/2027",
+    "resultado": "Termo de parceria ou carta de apoio assinada"
+  },
+  {
+    "id": "def-4",
+    "fase": "Definição e base — jan–fev/2027",
+    "titulo": "Constituir a comissão organizadora (Secretaria, coordenação local, GTs e convidados/as)",
+    "setor": "Pré-produção",
+    "criticidade": 5,
+    "horas": 6,
+    "prazo": "jan/2027",
+    "resultado": "Comissão com nomes, papéis e contatos no documento único do evento"
+  },
+  {
+    "id": "def-5",
+    "fase": "Definição e base — jan–fev/2027",
+    "titulo": "Convidar associados/as de MG para a comissão organizadora (usar filtro local em Ollama; 10–15 convites)",
+    "setor": "Produção",
+    "criticidade": 4,
+    "horas": 6,
+    "prazo": "jan–fev/2027",
+    "resultado": "Lista de convidados/as e respostas registradas"
+  },
+  {
+    "id": "def-6",
+    "fase": "Definição e base — jan–fev/2027",
+    "titulo": "Criar grupo de trabalho, calendário de reuniões (quinzenal) e modelo de ata",
+    "setor": "Produção",
+    "criticidade": 4,
+    "horas": 3,
+    "prazo": "jan/2027",
+    "resultado": "Calendário e responsável por pauta/ata definidos"
+  },
+  {
+    "id": "def-7",
+    "fase": "Definição e base — jan–fev/2027",
+    "titulo": "Abrir documento único de organização do Seminário (decisões, prazos, responsáveis)",
+    "setor": "Pré-produção",
+    "criticidade": 5,
+    "horas": 3,
+    "prazo": "jan/2027",
+    "resultado": "Documento compartilhado e atualizado semanalmente"
+  },
+  {
+    "id": "def-8",
+    "fase": "Definição e base — jan–fev/2027",
+    "titulo": "Definir tema, eixos e formato das atividades (GDs, oficinas, mesas, lançamentos e atividade cultural)",
+    "setor": "Pré-produção",
+    "criticidade": 5,
+    "horas": 6,
+    "prazo": "fev/2027",
+    "resultado": "Tema, eixos e tipos de atividade aprovados"
+  },
+  {
+    "id": "def-9",
+    "fase": "Definição e base — jan–fev/2027",
+    "titulo": "Levantar custos e montar orçamento (local, alimentação, transporte, hospedagem, som, comunicação, diagramação)",
+    "setor": "Pré-produção",
+    "criticidade": 5,
+    "horas": 8,
+    "prazo": "fev/2027",
+    "resultado": "Orçamento com cotas e responsável por cada rubrica"
+  },
+  {
+    "id": "def-10",
+    "fase": "Definição e base — jan–fev/2027",
+    "titulo": "Definir fluxo financeiro do evento (conta provisória, comprovantes, aprovação prévia da Tesouraria e prestação de contas)",
+    "setor": "Pré-produção",
+    "criticidade": 5,
+    "horas": 4,
+    "prazo": "fev/2027",
+    "resultado": "Regra de caixa escrita e aprovada pela Secretaria Executiva"
+  },
+  {
+    "id": "def-11",
+    "fase": "Definição e base — jan–fev/2027",
+    "titulo": "Definir política de inscrições/isenções e fonte de recursos; mapear editais e parcerias",
+    "setor": "Pré-produção",
+    "criticidade": 4,
+    "horas": 6,
+    "prazo": "fev/2027",
+    "resultado": "Tabela de inscrições, isenções e fontes aprovadas"
+  },
+  {
+    "id": "def-12",
+    "fase": "Definição e base — jan–fev/2027",
+    "titulo": "Criar/atualizar página do evento no site com ficha, aviso de privacidade e formulário de inscrição/propostas",
+    "setor": "Divulgação",
+    "criticidade": 4,
+    "horas": 6,
+    "prazo": "fev/2027",
+    "resultado": "Página publicada e formulário testado"
+  },
+  {
+    "id": "def-13",
+    "fase": "Definição e base — jan–fev/2027",
+    "titulo": "Montar ficha de acessibilidade e logística (BH ou Diamantina): transporte, hospedagem, alimentação, salas acessíveis",
+    "setor": "Infraestrutura",
+    "criticidade": 4,
+    "horas": 4,
+    "prazo": "fev/2027",
+    "resultado": "Ficha de logística com opções e custos"
+  },
+  {
+    "id": "def-14",
+    "fase": "Definição e base — jan–fev/2027",
+    "titulo": "Alinhar o checklist do Seminário ao Plano 2027 do IPDMS e às pendências da Secretaria",
+    "setor": "Produção",
+    "criticidade": 4,
+    "horas": 3,
+    "prazo": "fev/2027",
+    "resultado": "Checklist deste repositório referenciado no plano e nas pendências"
+  },
+  {
+    "id": "cham-15",
+    "fase": "Chamada e programação — mar–mai/2027",
+    "titulo": "Publicar circular 1 e chamada de GDs, oficinas e trabalhos",
+    "setor": "Divulgação",
+    "criticidade": 5,
+    "horas": 6,
+    "prazo": "mar/2027",
+    "resultado": "Chamada publicada no site e nas redes"
+  },
+  {
+    "id": "cham-16",
+    "fase": "Chamada e programação — mar–mai/2027",
+    "titulo": "Abrir submissões e inscrições (formulário e regras)",
+    "setor": "Produção",
+    "criticidade": 5,
+    "horas": 8,
+    "prazo": "mar/2027",
+    "resultado": "Formulários abertos e regras divulgadas"
+  },
+  {
+    "id": "cham-17",
+    "fase": "Chamada e programação — mar–mai/2027",
+    "titulo": "Divulgar a chamada nos GTs, PPGs, redes, e-mail e grupos de WhatsApp",
+    "setor": "Divulgação",
+    "criticidade": 4,
+    "horas": 8,
+    "prazo": "mar–abr/2027",
+    "resultado": "Mensagens enviadas e registro de divulgação"
+  },
+  {
+    "id": "cham-18",
+    "fase": "Chamada e programação — mar–mai/2027",
+    "titulo": "Formar comissão científica/avaliadora e distribuir critérios de avaliação",
+    "setor": "Pré-produção",
+    "criticidade": 5,
+    "horas": 5,
+    "prazo": "mar/2027",
+    "resultado": "Comissão com critérios e prazos definidos"
+  },
+  {
+    "id": "cham-19",
+    "fase": "Chamada e programação — mar–mai/2027",
+    "titulo": "Definir oficinas do IPDMS no EPED 2027 (POA/RS) e articular com a programação do Seminário",
+    "setor": "Produção",
+    "criticidade": 3,
+    "horas": 4,
+    "prazo": "mar–abr/2027",
+    "resultado": "Proposta de oficina e ministrantes indicados"
+  },
+  {
+    "id": "cham-20",
+    "fase": "Chamada e programação — mar–mai/2027",
+    "titulo": "Reservar salas/auditório, alojamento e espaços de apoio na cidade-sede",
+    "setor": "Pré-produção",
+    "criticidade": 5,
+    "horas": 8,
+    "prazo": "mar–abr/2027",
+    "resultado": "Reserva confirmada por escrito"
+  },
+  {
+    "id": "cham-21",
+    "fase": "Chamada e programação — mar–mai/2027",
+    "titulo": "Confirmar convidados/as (mesas, oficinas e debatedores) e enviar cartas-convite",
+    "setor": "Pré-produção",
+    "criticidade": 5,
+    "horas": 8,
+    "prazo": "abr–mai/2027",
+    "resultado": "Lista de convidados/as confirmados com horários"
+  },
+  {
+    "id": "cham-22",
+    "fase": "Chamada e programação — mar–mai/2027",
+    "titulo": "Receber e avaliar propostas de GDs, oficinas e trabalhos",
+    "setor": "Produção",
+    "criticidade": 5,
+    "horas": 12,
+    "prazo": "mai–jun/2027",
+    "resultado": "Pareceres e aceites registrados"
+  },
+  {
+    "id": "cham-23",
+    "fase": "Chamada e programação — mar–mai/2027",
+    "titulo": "Divulgar resultado dos aceites e orientações aos/às apresentadores/as",
+    "setor": "Divulgação",
+    "criticidade": 4,
+    "horas": 4,
+    "prazo": "jun/2027",
+    "resultado": "Comunicação enviada e lista de aceites publicada"
+  },
+  {
+    "id": "cham-24",
+    "fase": "Chamada e programação — mar–mai/2027",
+    "titulo": "Fechar a programação preliminar e distribuir atividades por sala e horário",
+    "setor": "Produção",
+    "criticidade": 5,
+    "horas": 10,
+    "prazo": "mai–jun/2027",
+    "resultado": "Grade preliminar validada pela comissão"
+  },
+  {
+    "id": "cham-25",
+    "fase": "Chamada e programação — mar–mai/2027",
+    "titulo": "Reservar hospedagem e transporte para convidados/as e delegações",
+    "setor": "Produção",
+    "criticidade": 5,
+    "horas": 8,
+    "prazo": "mai–jun/2027",
+    "resultado": "Reservas e traslados confirmados"
+  },
+  {
+    "id": "cham-26",
+    "fase": "Chamada e programação — mar–mai/2027",
+    "titulo": "Definir coffee/almoço, quantidades e restrições alimentares",
+    "setor": "Pré-produção",
+    "criticidade": 4,
+    "horas": 5,
+    "prazo": "jun/2027",
+    "resultado": "Cardápio e fornecedores definidos"
+  },
+  {
+    "id": "cham-27",
+    "fase": "Chamada e programação — mar–mai/2027",
+    "titulo": "Atualizar orçamento e submeter à aprovação da Secretaria/Tesouraria",
+    "setor": "Pré-produção",
+    "criticidade": 5,
+    "horas": 4,
+    "prazo": "mai/2027",
+    "resultado": "Orçamento aprovado e registrado"
+  },
+  {
+    "id": "cham-28",
+    "fase": "Chamada e programação — mar–mai/2027",
+    "titulo": "Realizar prestação de contas parcial de recursos recebidos e patrocínios",
+    "setor": "Pré-produção",
+    "criticidade": 4,
+    "horas": 4,
+    "prazo": "jun/2027",
+    "resultado": "Planilha parcial conciliada com comprovantes"
+  },
+  {
+    "id": "cham-29",
+    "fase": "Chamada e programação — mar–mai/2027",
+    "titulo": "Elaborar plano de acessibilidade, primeiros socorros e contingência para o evento",
+    "setor": "Infraestrutura",
+    "criticidade": 4,
+    "horas": 4,
+    "prazo": "mai–jun/2027",
+    "resultado": "Plano escrito e equipe de referência definida"
+  },
+  {
+    "id": "div-30",
+    "fase": "Divulgação e comunicação — jun–ago/2027",
+    "titulo": "Criar identidade visual do Seminário (arte, banner, certificado, modelo de crachá)",
+    "setor": "Divulgação",
+    "criticidade": 4,
+    "horas": 10,
+    "prazo": "jun/2027",
+    "resultado": "Peças aprovadas e salvas em pasta compartilhada"
+  },
+  {
+    "id": "div-31",
+    "fase": "Divulgação e comunicação — jun–ago/2027",
+    "titulo": "Publicar circular 2 com programação, inscrições, alojamento e acessibilidade",
+    "setor": "Divulgação",
+    "criticidade": 5,
+    "horas": 4,
+    "prazo": "jun–jul/2027",
+    "resultado": "Circular publicada no site, redes e e-mail"
+  },
+  {
+    "id": "div-32",
+    "fase": "Divulgação e comunicação — jun–ago/2027",
+    "titulo": "Executar campanha nas redes (Instagram, site, e-mail, WhatsApp) até o evento",
+    "setor": "Divulgação",
+    "criticidade": 4,
+    "horas": 8,
+    "prazo": "jun–ago/2027",
+    "resultado": "Calendário de posts cumprido e métricas registradas"
+  },
+  {
+    "id": "div-33",
+    "fase": "Divulgação e comunicação — jun–ago/2027",
+    "titulo": "Publicar página final do evento com programação, mapa, acessibilidade e alojamento",
+    "setor": "Divulgação",
+    "criticidade": 4,
+    "horas": 6,
+    "prazo": "jul/2027",
+    "resultado": "Página revisada e no ar"
+  },
+  {
+    "id": "div-34",
+    "fase": "Divulgação e comunicação — jun–ago/2027",
+    "titulo": "Produzir sinalização, crachás, listas e kit de participantes",
+    "setor": "Divulgação",
+    "criticidade": 3,
+    "horas": 6,
+    "prazo": "jul–ago/2027",
+    "resultado": "Materiais impressos e organizados"
+  },
+  {
+    "id": "div-35",
+    "fase": "Divulgação e comunicação — jun–ago/2027",
+    "titulo": "Acionar imprensa local, rádios, coletivos e universidades parceiras",
+    "setor": "Divulgação",
+    "criticidade": 3,
+    "horas": 4,
+    "prazo": "jul/2027",
+    "resultado": "Release enviado e agenda de entrevistas"
+  },
+  {
+    "id": "div-36",
+    "fase": "Divulgação e comunicação — jun–ago/2027",
+    "titulo": "Preparar certificados e sistema de registro de presença",
+    "setor": "Produção",
+    "criticidade": 4,
+    "horas": 6,
+    "prazo": "jul–ago/2027",
+    "resultado": "Modelo de certificado e planilha/formulário de presença prontos"
+  },
+  {
+    "id": "div-37",
+    "fase": "Divulgação e comunicação — jun–ago/2027",
+    "titulo": "Definir roteiro de fotos, filmagem e cobertura do evento",
+    "setor": "Divulgação",
+    "criticidade": 3,
+    "horas": 4,
+    "prazo": "ago/2027",
+    "resultado": "Equipe de registro escalada e autorizações previstas"
+  },
+  {
+    "id": "div-38",
+    "fase": "Divulgação e comunicação — jun–ago/2027",
+    "titulo": "Confirmar convidados/as e ministrantes (reconfirmação final)",
+    "setor": "Produção",
+    "criticidade": 5,
+    "horas": 4,
+    "prazo": "jul–ago/2027",
+    "resultado": "Lista final confirmada e contatos de logística"
+  },
+  {
+    "id": "div-39",
+    "fase": "Divulgação e comunicação — jun–ago/2027",
+    "titulo": "Preparar materiais das mesas e dos GTs (régua de tempo, roteiro, apresentações)",
+    "setor": "Produção",
+    "criticidade": 4,
+    "horas": 5,
+    "prazo": "ago/2027",
+    "resultado": "Materiais enviados com antecedência"
+  },
+  {
+    "id": "infra-40",
+    "fase": "Infraestrutura e logística — jul–ago/2027",
+    "titulo": "Contratar/confirmar som, projeção, microfones e internet",
+    "setor": "Infraestrutura",
+    "criticidade": 5,
+    "horas": 5,
+    "prazo": "jul–ago/2027",
+    "resultado": "Equipamentos contratados e responsáveis definidos"
+  },
+  {
+    "id": "infra-41",
+    "fase": "Infraestrutura e logística — jul–ago/2027",
+    "titulo": "Definir mapa de salas, auditório e espaços de GTs/oficinas",
+    "setor": "Infraestrutura",
+    "criticidade": 5,
+    "horas": 6,
+    "prazo": "jul/2027",
+    "resultado": "Mapa de salas por dia e atividade"
+  },
+  {
+    "id": "infra-42",
+    "fase": "Infraestrutura e logística — jul–ago/2027",
+    "titulo": "Definir transporte de convidados/as, traslados internos e estacionamento",
+    "setor": "Infraestrutura",
+    "criticidade": 4,
+    "horas": 5,
+    "prazo": "jul–ago/2027",
+    "resultado": "Cronograma de chegadas e saídas por pessoa"
+  },
+  {
+    "id": "infra-43",
+    "fase": "Infraestrutura e logística — jul–ago/2027",
+    "titulo": "Preparar acessibilidade física, Libras/legendas (quando possível) e leitura fácil",
+    "setor": "Infraestrutura",
+    "criticidade": 4,
+    "horas": 5,
+    "prazo": "jul/2027",
+    "resultado": "Recursos de acessibilidade contratados/confirmados"
+  },
+  {
+    "id": "infra-44",
+    "fase": "Infraestrutura e logística — jul–ago/2027",
+    "titulo": "Definir segurança, primeiros socorros e plano de contingência",
+    "setor": "Infraestrutura",
+    "criticidade": 4,
+    "horas": 3,
+    "prazo": "ago/2027",
+    "resultado": "Contatos de emergência e rota de evacuação"
+  },
+  {
+    "id": "infra-45",
+    "fase": "Infraestrutura e logística — jul–ago/2027",
+    "titulo": "Montar credenciamento, estandes e sala de apoio",
+    "setor": "Infraestrutura",
+    "criticidade": 4,
+    "horas": 4,
+    "prazo": "D-2",
+    "resultado": "Posto de credenciamento e sala de apoio prontos"
+  },
+  {
+    "id": "infra-46",
+    "fase": "Infraestrutura e logística — jul–ago/2027",
+    "titulo": "Comprar insumos de apoio (banners, fitas, extensões, água, café)",
+    "setor": "Infraestrutura",
+    "criticidade": 3,
+    "horas": 6,
+    "prazo": "D-3",
+    "resultado": "Estoque conferido e guardado"
+  },
+  {
+    "id": "infra-47",
+    "fase": "Infraestrutura e logística — jul–ago/2027",
+    "titulo": "Testar som, projeção e internet em todas as salas",
+    "setor": "Infraestrutura",
+    "criticidade": 5,
+    "horas": 3,
+    "prazo": "D-1",
+    "resultado": "Todas as salas aprovadas no teste"
+  },
+  {
+    "id": "infra-48",
+    "fase": "Infraestrutura e logística — jul–ago/2027",
+    "titulo": "Montagem final do espaço e sinalização",
+    "setor": "Infraestrutura",
+    "criticidade": 4,
+    "horas": 4,
+    "prazo": "D-1",
+    "resultado": "Espaço montado conforme mapa e sinalizado"
+  },
+  {
+    "id": "rec-49",
+    "fase": "Inscrições, convidados e recepção — jun–ago/2027",
+    "titulo": "Confirmar inscrições, emitir recibos e organizar lista de presença",
+    "setor": "Produção",
+    "criticidade": 4,
+    "horas": 6,
+    "prazo": "jun–jul/2027",
+    "resultado": "Lista consolidada e recibos emitidos"
+  },
+  {
+    "id": "rec-50",
+    "fase": "Inscrições, convidados e recepção — jun–ago/2027",
+    "titulo": "Fechar lista de alojamento e transporte por delegação",
+    "setor": "Recepção",
+    "criticidade": 5,
+    "horas": 4,
+    "prazo": "jul–ago/2027",
+    "resultado": "Lista de alojamento e traslados fechada"
+  },
+  {
+    "id": "rec-51",
+    "fase": "Inscrições, convidados e recepção — jun–ago/2027",
+    "titulo": "Montar escala de recepção, credenciamento e apoio por turno",
+    "setor": "Recepção",
+    "criticidade": 4,
+    "horas": 4,
+    "prazo": "ago/2027",
+    "resultado": "Escala coberta e substituições definidas"
+  },
+  {
+    "id": "rec-52",
+    "fase": "Inscrições, convidados e recepção — jun–ago/2027",
+    "titulo": "Preparar kit de recepção (crachás, listas, programa, mapa, orientações)",
+    "setor": "Recepção",
+    "criticidade": 4,
+    "horas": 6,
+    "prazo": "D-3",
+    "resultado": "Kits montados e conferidos"
+  },
+  {
+    "id": "rec-53",
+    "fase": "Inscrições, convidados e recepção — jun–ago/2027",
+    "titulo": "Briefing geral de equipe e voluntários/as",
+    "setor": "Produção",
+    "criticidade": 5,
+    "horas": 2,
+    "prazo": "D-1",
+    "resultado": "Equipe alinhada sobre fluxos, salas e emergências"
+  },
+  {
+    "id": "rec-54",
+    "fase": "Inscrições, convidados e recepção — jun–ago/2027",
+    "titulo": "Receber convidados/as e delegações no evento",
+    "setor": "Recepção",
+    "criticidade": 4,
+    "horas": 4,
+    "prazo": "durante o evento",
+    "resultado": "Convidados/as acolhidos e encaminhados"
+  },
+  {
+    "id": "rec-55",
+    "fase": "Inscrições, convidados e recepção — jun–ago/2027",
+    "titulo": "Apoiar mesas, GTs, oficinas e lançamentos",
+    "setor": "Produção",
+    "criticidade": 4,
+    "horas": 8,
+    "prazo": "durante o evento",
+    "resultado": "Atividades dentro do horário e com suporte"
+  },
+  {
+    "id": "rec-56",
+    "fase": "Inscrições, convidados e recepção — jun–ago/2027",
+    "titulo": "Registrar presença e ocorrências por atividade",
+    "setor": "Produção",
+    "criticidade": 4,
+    "horas": 2,
+    "prazo": "cada dia",
+    "resultado": "Lista de presença e relatório diário"
+  },
+  {
+    "id": "rec-57",
+    "fase": "Inscrições, convidados e recepção — jun–ago/2027",
+    "titulo": "Fechar o dia com relatório de 5 linhas e ajustes para o dia seguinte",
+    "setor": "Produção",
+    "criticidade": 3,
+    "horas": 1,
+    "prazo": "cada dia",
+    "resultado": "Resumo enviado à equipe"
+  },
+  {
+    "id": "pos-58",
+    "fase": "Evento e pós-evento — ago–dez/2027",
+    "titulo": "Realizar credenciamento e abertura oficial do Seminário",
+    "setor": "Recepção",
+    "criticidade": 5,
+    "horas": 4,
+    "prazo": "ago/2027",
+    "resultado": "Abertura realizada e presença registrada"
+  },
+  {
+    "id": "pos-59",
+    "fase": "Evento e pós-evento — ago–dez/2027",
+    "titulo": "Realizar GDs, oficinas, mesas, lançamentos e atividade cultural",
+    "setor": "Produção",
+    "criticidade": 5,
+    "horas": 24,
+    "prazo": "ago/2027",
+    "resultado": "Programação cumprida e registro por atividade"
+  },
+  {
+    "id": "pos-60",
+    "fase": "Evento e pós-evento — ago–dez/2027",
+    "titulo": "Realizar a AG ordinária/plenária e registrar deliberações",
+    "setor": "Produção",
+    "criticidade": 5,
+    "horas": 4,
+    "prazo": "ago/2027",
+    "resultado": "Ata e encaminhamentos registrados"
+  },
+  {
+    "id": "pos-61",
+    "fase": "Evento e pós-evento — ago–dez/2027",
+    "titulo": "Encerrar o evento, agradecer e divulgar balanço inicial",
+    "setor": "Produção",
+    "criticidade": 4,
+    "horas": 3,
+    "prazo": "ago/2027",
+    "resultado": "Mensagem de encerramento e primeiros números"
+  },
+  {
+    "id": "pos-62",
+    "fase": "Evento e pós-evento — ago–dez/2027",
+    "titulo": "Coletar avaliações de participantes e da equipe",
+    "setor": "Produção",
+    "criticidade": 3,
+    "horas": 3,
+    "prazo": "ago–set/2027",
+    "resultado": "Formulário aplicado e resultados tabulados"
+  },
+  {
+    "id": "pos-63",
+    "fase": "Evento e pós-evento — ago–dez/2027",
+    "titulo": "Enviar agradecimentos a convidados/as, apoiadores/as e parceiros/as",
+    "setor": "Divulgação",
+    "criticidade": 3,
+    "horas": 4,
+    "prazo": "set/2027",
+    "resultado": "Mensagens enviadas e registradas"
+  },
+  {
+    "id": "pos-64",
+    "fase": "Evento e pós-evento — ago–dez/2027",
+    "titulo": "Organizar o acervo do evento (fotos, atas, gravações, listas) na base local",
+    "setor": "Produção",
+    "criticidade": 3,
+    "horas": 6,
+    "prazo": "set/2027",
+    "resultado": "Pasta do acervo organizada e com backup"
+  },
+  {
+    "id": "pos-65",
+    "fase": "Evento e pós-evento — ago–dez/2027",
+    "titulo": "Produzir relatório final do evento com números e lições aprendidas",
+    "setor": "Produção",
+    "criticidade": 4,
+    "horas": 8,
+    "prazo": "set–out/2027",
+    "resultado": "Relatório final aprovado pela comissão"
+  },
+  {
+    "id": "pos-66",
+    "fase": "Evento e pós-evento — ago–dez/2027",
+    "titulo": "Prestar contas final do evento à Tesouraria e ao Conselho Fiscal",
+    "setor": "Pré-produção",
+    "criticidade": 5,
+    "horas": 8,
+    "prazo": "set–out/2027",
+    "resultado": "Prestação de contas aprovada e arquivada"
+  },
+  {
+    "id": "pos-67",
+    "fase": "Evento e pós-evento — ago–dez/2027",
+    "titulo": "Publicar Anais/trabalhos e emitir certificados",
+    "setor": "Divulgação",
+    "criticidade": 4,
+    "horas": 12,
+    "prazo": "set–dez/2027",
+    "resultado": "Anais e certificados disponibilizados"
+  },
+  {
+    "id": "pos-68",
+    "fase": "Evento e pós-evento — ago–dez/2027",
+    "titulo": "Avaliar a comissão organizadora e registrar recomendações para 2028",
+    "setor": "Produção",
+    "criticidade": 3,
+    "horas": 3,
+    "prazo": "out/2027",
+    "resultado": "Ata de avaliação e encaminhamentos"
+  },
+  {
+    "id": "pos-69",
+    "fase": "Evento e pós-evento — ago–dez/2027",
+    "titulo": "Dar devolutiva às Seções/GTs e registrar o Seminário na memória do IPDMS",
+    "setor": "Produção",
+    "criticidade": 3,
+    "horas": 2,
+    "prazo": "out/2027",
+    "resultado": "Registro na memória e retorno às Seções/GTs"
+  },
+  {
+    "id": "pos-70",
+    "fase": "Evento e pós-evento — ago–dez/2027",
+    "titulo": "Definir periodicidade e próximos encontros (IPDMS/RENAP/RENAJU) com base na avaliação",
+    "setor": "Produção",
+    "criticidade": 3,
+    "horas": 3,
+    "prazo": "nov–dez/2027",
+    "resultado": "Proposta para 2028 aprovada pela Secretaria"
+  }
+]
